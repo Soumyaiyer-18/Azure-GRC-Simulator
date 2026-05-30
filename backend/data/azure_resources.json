@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sa-001",
+    "name": "prodstorageaccount",
+    "type": "StorageAccount",
+    "region": "East US",
+    "config": {
+      "https_only": false,
+      "encryption_enabled": true,
+      "public_access": true
+    }
+  },
+  {
+    "id": "sa-002",
+    "name": "backupstorageaccount",
+    "type": "StorageAccount",
+    "region": "West US",
+    "config": {
+      "https_only": true,
+      "encryption_enabled": true,
+      "public_access": false
+    }
+  },
+  {
+    "id": "vm-001",
+    "name": "prod-vm-01",
+    "type": "VirtualMachine",
+    "region": "East US",
+    "config": {
+      "public_ip": true,
+      "disk_encryption": true,
+      "os": "Windows Server 2022"
+    }
+  },
+  {
+    "id": "vm-002",
+    "name": "dev-vm-01",
+    "type": "VirtualMachine",
+    "region": "East US",
+    "config": {
+      "public_ip": false,
+      "disk_encryption": true,
+      "os": "Ubuntu 22.04"
+    }
+  },
+  {
+    "id": "nsg-001",
+    "name": "prod-nsg",
+    "type": "NetworkSecurityGroup",
+    "region": "East US",
+    "config": {
+      "allow_all_inbound": false,
+      "allow_all_outbound": false
+    }
+  },
+  {
+    "id": "iam-001",
+    "name": "global-admin-policy",
+    "type": "IAMPolicy",
+    "region": "Global",
+    "config": {
+      "mfa_disabled": true,
+      "privileged_access": true
+    }
+  }
+]
